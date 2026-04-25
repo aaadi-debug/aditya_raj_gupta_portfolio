@@ -81,7 +81,16 @@ const TECH_STACK: TechItem[] = [
     name: 'MySQL', category: 'Database', color: '#4479A1', bgColor: 'rgba(68,121,161,0.1)',
     icon: '/assets/icons/mysql.svg',
   },
+
   // Tools
+  {
+    name: 'WordPress', category: 'Tools', color: '#21759B', bgColor: 'rgba(33,117,155,0.1)',
+    icon: '/assets/icons/wordpress.svg',
+  },
+  {
+    name: 'Shopify', category: 'Tools', color: '#95BF47', bgColor: 'rgba(149,191,71,0.1)',
+    icon: '/assets/icons/shopify.svg',
+  },
   {
     name: 'GitHub', category: 'Tools', color: '#F05032', bgColor: 'rgba(240,80,50,0.1)',
     icon: '/assets/icons/github.svg',
