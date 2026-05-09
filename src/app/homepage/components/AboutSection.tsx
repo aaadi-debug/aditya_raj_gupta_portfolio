@@ -52,7 +52,7 @@ export default function AboutSection() {
           <div className="reveal reveal-delay-1 relative">
             <div className="relative rounded-3xl overflow-hidden aspect-[4/5] max-w-sm mx-auto lg:mx-0">
               <Image
-                src="/assets/images/aditya_profile.png"
+                src="/assets/images/Aditya Raj Gupta.png"
                 alt="Developer at desk with dual monitors, dark room with blue LED ambient light, coding environment"
                 fill
                 className="object-cover"
